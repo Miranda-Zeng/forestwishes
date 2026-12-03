@@ -1,6 +1,6 @@
 function setup() {
-    createCanvas(500, 400);
-    background(255);
+    createCanvas(min(windowWidth - 40, 400), 450);
+    background("#FFF8EF");
   }
   
   function mouseDragged() {
