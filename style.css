@@ -1,5 +1,111 @@
 canvas {
     display: block;
-    margin: 20px auto;
     touch-action: none;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  }
+
+  #canva {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+  }
+  
+  #colors {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .color-btn {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: none;
+  }
+
+  h1 {
+    text-align: center;
+  }
+
+  #wishSection {
+    width: min(400px, 90%);
+    margin: 25px auto;
+    text-align: center;
+  }
+  
+  #wish {
+    width: 100%;
+    box-sizing: border-box;
+    min-height: 50px;
+    padding: 12px;
+    border: 1px solid #ede296;
+    border-radius: 10px;
+    font-size: 16px;
+    resize: vertical;
+  }
+  
+  #wishSection button {
+    margin-top: 15px;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 25px;
+    background: #2D8659;
+    color: white;
+  }
+
+  #preview {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 10;
+    justify-content: center;
+    align-items: center;
+  }
+
+  #previewCard {
+    background: #FFF8EF;
+    padding: 20px;
+    border-radius: 15px;
+    width: min(350px, 85vw);
+    max-height: 85vh;
+    overflow-y: auto;
+    text-align: center;
+    color: #315C46;
+  }
+  
+  #treePreview {
+    display: block;
+    width: 100%;
+    max-height: 45vh;
+    object-fit: contain;
+    border-radius: 10px;
+  }
+
+  #wishPreview {
+    font-size: 17px;
+    font-style: italic;
+    line-height: 1.6;
+    margin: 20px 0;
+    overflow-wrap: anywhere;
+  }
+
+  #previewCard button {
+    padding: 10px 16px;
+    border-radius: 25px;
+    font-size: 13px;
+    margin: 5px;
+  }
+
+  #edit-btn {
+    background: white;
+    border: 1px solid #315C46;
+    color: #315C46;
+  }
+  
+  #upload-btn {
+    background: #315C46;
+    border: 1px solid #315C46;
+    color: white;
   }

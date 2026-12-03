@@ -1,15 +1,42 @@
+let brushColor = "#2D8659";
+
 function setup() {
-    createCanvas(min(windowWidth - 40, 400), 450);
+    let canvas = createCanvas(min(windowWidth - 40, 400), 450);
+    canvas.parent("canva");
     background("#FFF8EF");
   }
   
   function mouseDragged() {
     
-      stroke("#2D8659");
-      strokeWeight(8);
-      strokeCap(ROUND);
+    stroke(brushColor);
+    strokeWeight(8);
+    strokeCap(ROUND);
   
-      line(pmouseX, pmouseY, mouseX, mouseY);
-      return false;
+    line(pmouseX, pmouseY, mouseX, mouseY);
+    return false;
     
+  }
+
+  function changeColor(color) {
+    brushColor = color;
+  }
+
+  function clearCanvas() {
+    background("#FFF8EF");
+  }
+
+  function finishTree() {
+    let wish = document.getElementById("wish").value;
+    if (wish.trim() === "") {
+      alert("Please write a wish first!");
+      return;
+    }
+    let canvas = document.querySelector("#canva canvas");
+    document.getElementById("treePreview").src = canvas.toDataURL("image/png");
+    document.getElementById("wishPreview").textContent = wish;
+    document.getElementById("preview").style.display = "flex";
+  }
+
+  function closePreview() {
+    document.getElementById("preview").style.display = "none";
   }

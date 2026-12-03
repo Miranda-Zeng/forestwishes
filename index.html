@@ -4,10 +4,35 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Forest of Wishes</title>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.11/p5.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/p5@2.3.4/lib/p5.js"></script>
 </head>
 <body>
   <h1>Draw your Christmas tree!</h1>
+  <div id="canva"></div>
+  <div id="colors">
+    <button class="color-btn" style="background-color: #2D8659;" onclick="changeColor('#2D8659')"></button>
+    <button class="color-btn" style="background-color: #E5A0AC;" onclick="changeColor('#E5A0AC')"></button>
+    <button class="color-btn" style="background-color: #E6BF59;" onclick="changeColor('#E6BF59')"></button>
+    <button class="color-btn" style="background-color: #729fe2;" onclick="changeColor('#729fe2')"></button>
+    <button class="color-btn" style="background-color: #884b0b;" onclick="changeColor('#884b0b')"></button>
+    <button onclick="changeColor('#FFF8EF')">Eraser</button>
+    <button onclick="clearCanvas()">Clear</button>
+  </div>
+  <div id="wishSection">
+    <p>Leave your wish ~</p>
+    <textarea id="wish" placeholder="Write your wish here..." maxlength="200"></textarea>
+    <button onclick="finishTree()">Preview My Tree</button>
+  </div>
+  <div id="preview">
+    <div id="previewCard">
+      <h2>Your Christmas Tree 🎄</h2>
+      <img id="treePreview">
+      <p id="wishPreview"></p>
+      <button id = "edit-btn" onclick="closePreview()">Back to Edit</button>
+      <button id="upload-btn">Upload My Tree</button>
+    </div>
+  </div>
   <script src="script.js"></script>
 </body>
 </html>
