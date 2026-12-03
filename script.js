@@ -40,3 +40,14 @@ function setup() {
   function closePreview() {
     document.getElementById("preview").style.display = "none";
   }
+
+  function uploadTree() {
+    let image = document.getElementById("treePreview").src;
+    let newTree = document.createElement("img");
+    newTree.src = image;
+    newTree.className = "forestTree";
+    document.getElementById("trees").appendChild(newTree);
+    document.getElementById("preview").style.display = "none";
+    document.getElementById("forest").style.display = "block";
+    document.getElementById("drawingPage").style.display = "none";
+  }
